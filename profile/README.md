@@ -49,6 +49,16 @@ We believe in giving back to the developer community. Here are some of our notab
 | [TPObfuscatedString](https://github.com/techprimate/TPObfuscatedString) | Obfuscate your strings in Swift easily | ![Stars](https://img.shields.io/github/stars/techprimate/TPObfuscatedString?style=flat-square) |
 | [BrandMyAppScreenshot](https://github.com/techprimate/BrandMyAppScreenshot) | Brand your app screenshots with custom overlays and watermarks | ![Stars](https://img.shields.io/github/stars/techprimate/BrandMyAppScreenshot?style=flat-square) |
 
+### Mobile Apps
+
+Showcasing state-of-the-art native iOS development:
+
+- **[Flinky](https://github.com/techprimate/Flinky)** – Modern SwiftUI app for organizing and sharing links via QR codes ([App Store](https://apps.apple.com/us/app/flinky/id6748324734))
+  - Built entirely with SwiftUI and SwiftData
+  - Privacy-focused with local storage and offline-first architecture
+  - Full VoiceOver support and accessibility features
+  - Open source with production-quality codebase
+
 ### Multi-Platform Clients
 
 - **[OnLaunch iOS Client](https://github.com/kula-app/OnLaunch-iOS-Client)** – Native Swift implementation
@@ -86,6 +96,7 @@ Our custom GitHub Actions:
 **Mobile** • **Web & Backend** • **Cloud & DevOps** • **AI & Tools**
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -125,7 +136,7 @@ We combine technical excellence with user-centered design:
 
 <div align="center">
 
-**13+** Mobile Apps Released • **900+** GitHub Stars • **36+** App Designs Created • **14+** Open Source Projects • **10+** Custom GitHub Actions
+**14+** Mobile Apps Released • **900+** GitHub Stars • **36+** App Designs Created • **15+** Open Source Projects • **10+** Custom GitHub Actions
 
 </div>
 
